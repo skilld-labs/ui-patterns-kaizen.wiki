@@ -1,5 +1,3 @@
-# Component Structure 
-
 `/THEMENAME/templates/patterns/(atoms|molecules|...)/`
 
 ### Static files:
